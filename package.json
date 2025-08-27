@@ -1,0 +1,26 @@
+{
+  "name": "upstox-oauth-demo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js",
+    "dev": "PORT=3000 node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hiddentruth116/RideFlow.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/hiddentruth116/RideFlow/issues"
+  },
+  "homepage": "https://github.com/hiddentruth116/RideFlow#readme",
+  "dependencies": {
+    "express": "^5.1.0",
+    "node-fetch": "^2.7.0"
+  }
+}
